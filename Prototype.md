@@ -36,7 +36,6 @@ public:
    virtual ~Document() { }
 };
 
-
 // Concrete prototypes : xmlDoc, plainDoc, spreadsheetDoc
 
 class xmlDoc : public Document 

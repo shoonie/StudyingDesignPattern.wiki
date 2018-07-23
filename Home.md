@@ -7,3 +7,4 @@ with Design Patterns Elements of Reusable Object-Oriented Software - Addison Wes
 2. [Builder](Builder)
 3. [Factory Method](FactoryMethod)
 4. [Prototype](Prototype)
+5. [Singleton](Singleton)

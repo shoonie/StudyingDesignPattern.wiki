@@ -1,6 +1,7 @@
 Welcome to the Studying Design Pattern.
 
-For Studying Design Patterns 
+For Studying Design Patterns
+with Design Patterns Elements of Reusable Object-Oriented Software - Addison Wesley
 
 1. [Abstract Factory](AbstractFactory)
 2. [Builder](Builder)

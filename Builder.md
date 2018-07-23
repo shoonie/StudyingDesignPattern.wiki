@@ -21,7 +21,7 @@ Separate the construction of a complex object from its representation so that th
 #include <iostream>
 using namespace std;
  
-class CDeskTop
+class CDeskTop //product
 {
  
 public:
@@ -54,7 +54,7 @@ private:
     string m_sMotherBoard;
 };
  
-class IDeskTopBuilder
+class IDeskTopBuilder //Builder
 {
 public:
     virtual ~ IDeskTopBuilder() {}
@@ -79,7 +79,7 @@ protected:
     CDeskTop* m_pDeskTop;
 };
  
-class DellDeskTopBuilder : public IDeskTopBuilder
+class DellDeskTopBuilder : public IDeskTopBuilder //concrete builder
 {
 public:
     void BuidMonitor()      { m_pDeskTop->SetMonitor("Dell Monitor"); }
@@ -91,7 +91,7 @@ public:
     void BuildMotherBoard() { m_pDeskTop->SetMotherBoard("Gigabyte");}
 };
  
-class AcerDeskTopBuilder : public IDeskTopBuilder
+class AcerDeskTopBuilder : public IDeskTopBuilder //concrete builder
 {
 public:
     void BuidMonitor()      { m_pDeskTop->SetMonitor("Acer Monitor"); }
@@ -103,7 +103,7 @@ public:
     void BuildMotherBoard() { m_pDeskTop->SetMotherBoard("Gigabyte");}
 };
  
-class ComputerShopDirector
+class ComputerShopDirector //director
 {
 public:
  void SetDeskTopBuilder(IDeskTopBuilder* pBuilder) { m_pBuilder = pBuilder;           }

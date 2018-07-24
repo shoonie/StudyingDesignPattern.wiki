@@ -1,4 +1,3 @@
-# Abstract Factory
 ## Intent
 Provide an interface for creating families of related or dependent without specifying their concrete classes.
 

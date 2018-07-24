@@ -75,7 +75,7 @@ class Composite : public IComposite
 public:
 	void Display(void)const
 	{
-		for (auto iter = elems.begin(); iter != elems.end(); ++iter)
+		for (auto iter: elems)
 		{
 			cout << (*iter)->value() << "\n";
 		}
@@ -89,7 +89,7 @@ public:
  
 	~Composite()
 	{
-		for (auto iter = elems.begin(); iter != elems.end(); ++iter)
+		for (auto iter: elems)
 		{
 			delete *iter;
 		}

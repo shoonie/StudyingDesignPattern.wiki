@@ -111,7 +111,6 @@ int main()
 	clientComposite->Add(c);
 	clientComposite->Display();
 
-	getchar();
 	return 1;
 }
 ```

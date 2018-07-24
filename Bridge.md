@@ -11,7 +11,7 @@ Decouple an abstraction from its implementation so that the two can vary indepen
 3. Hiding implementation detail from clients.
 
 ## Implementation
-1. Only on e Implementor.
+1. Only one Implementor.
 2. Creating the right Implementor object.
 3. Sharing implmentors.
 

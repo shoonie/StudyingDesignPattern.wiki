@@ -75,7 +75,7 @@ class Composite : public IComposite
 public:
 	void Display(void)const
 	{
-		for (vector<node*>::const_iterator iter = elems.begin(); iter != elems.end(); ++iter)
+		for (auto iter = elems.begin(); iter != elems.end(); ++iter)
 		{
 			cout << (*iter)->value() << "\n";
 		}
@@ -89,7 +89,7 @@ public:
  
 	~Composite()
 	{
-		for (vector<node*>::const_iterator iter = elems.begin(); iter != elems.end(); ++iter)
+		for (auto iter = elems.begin(); iter != elems.end(); ++iter)
 		{
 			delete *iter;
 		}
@@ -101,9 +101,9 @@ int main()
 	node* a = new node(5);
 	node* b = new node(6);
 	node* c = new node(7);
-	IComposite* clientSingle = new Single(a);
+	IComposite* clientSingle = new Single(a); //leaf
 	clientSingle->Display();
-	clientSingle->Add(b);
+	clientSingle->Add(b); // can't add on the leaf
 	cout << "\n";
 	IComposite* clientComposite = new Composite();
 	clientComposite->Add(b);

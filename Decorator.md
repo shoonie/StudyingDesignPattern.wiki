@@ -18,6 +18,8 @@ Attach additional responsibilities to an object dynamically. Decorators provide 
 
 ## Sample Code
 ```C++
+// good example of https://cppcodetips.wordpress.com/2016/10/31/decorator-pattern-explained-with-c-sample/
+
 #include "stdafx.h"
 #include <iostream>
 
@@ -42,13 +44,10 @@ public:
 
 class IceCreamDecorator : public IiceCream
 {
-
 public:
 	IceCreamDecorator(IiceCream& decorator) :m_Decorator(decorator)
 	{
-
 	}
-
 	virtual void Make()
 	{
 		m_Decorator.Make();
@@ -59,44 +58,35 @@ private:
 
 class WithFruits : public IceCreamDecorator
 {
-
 public:
 	WithFruits(IiceCream& decorator) :IceCreamDecorator(decorator)
 	{
-
 	}
 	virtual void Make()
 	{
 		IceCreamDecorator::Make();
 		std::cout << " + Fruits";
 	}
-
 };
 
 class WithNuts : public IceCreamDecorator
 {
-
 public:
 	WithNuts(IiceCream& decorator) :IceCreamDecorator(decorator)
 	{
-
 	}
-
 	virtual void Make()
 	{
 		IceCreamDecorator::Make();
 		std::cout << " + Nuts";
 	}
-
 };
 
 class WithWafers : public IceCreamDecorator
 {
-
 public:
 	WithWafers(IiceCream& decorator) :IceCreamDecorator(decorator)
 	{
-
 	}
 
 	virtual void Make()
@@ -104,7 +94,6 @@ public:
 		IceCreamDecorator::Make();
 		std::cout << " + Wafers";
 	}
-
 };
 
 int _tmain(int argc, _TCHAR* argv[])

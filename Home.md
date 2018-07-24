@@ -10,3 +10,4 @@ with Design Patterns Elements of Reusable Object-Oriented Software - Addison Wes
 5. [Singleton](Singleton)
 6. [Adapter](Adapter)
 7. [Bridge](Bridge)
+8. [Composite](Composite)

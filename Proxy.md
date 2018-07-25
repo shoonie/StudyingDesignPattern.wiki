@@ -69,9 +69,11 @@ image->Draw(Point(50,100));
 // ImagePtr objects differently in this approach.
 ```
 2. Proxy doesn't always have to know the type of real subject.
-
+If a Proxy class can deal with its subject solely through an abstract interface, then there's no need to make a Proxy class for each RealSubject class; the proxy can deal with all Realsubject classes uniformly.
+ 
 ## Sample Code
-```C+
+
+``` C+
 #include<iostream>
 #include<string>
 

@@ -173,6 +173,6 @@ int main()
 
   return 0;
 }
-// also many examples of making trees in the wood.
+// also many examples of making lots of trees in the game.
 // check http://gameprogrammingpatterns.com/flyweight.html
 ```

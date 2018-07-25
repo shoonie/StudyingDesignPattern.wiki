@@ -74,5 +74,5 @@ If a Proxy class can deal with its subject solely through an abstract interface,
 ## Sample Code
 
 ```C+
-asd
+int main()
 ```

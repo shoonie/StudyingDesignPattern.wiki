@@ -12,3 +12,4 @@ with Design Patterns Elements of Reusable Object-Oriented Software - Addison Wes
 7. [Bridge](Bridge)
 8. [Composite](Composite)
 9. [Decorator](Decorator)
+10. [Facade](Facade)

@@ -14,3 +14,4 @@ with Design Patterns Elements of Reusable Object-Oriented Software - Addison Wes
 9. [Decorator](Decorator)
 10. [Facade](Facade)
 11. [Flyweight](Flyweight)
+12. [Proxy](Proxy)

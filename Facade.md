@@ -15,6 +15,7 @@ Provide a unified interface to as set of interface in a subsystem. Facade define
 
 ## Sample Code
 ```C++
+//  code from http://www.bogotobogo.com/DesignPatterns/facade.php
 #include <iostream>
 
 // Subsystem 1

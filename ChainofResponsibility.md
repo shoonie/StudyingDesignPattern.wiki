@@ -6,8 +6,8 @@ Avoid coupling the sender of a request to its receiver by giving more than one o
 
 ## Consequences
 1. Reduced coupling.
-2. Added flexibility in assigning responsibilities to objects
-3. Receipt isn't guaranteed
+2. Added flexibility in assigning responsibilities to objects.
+3. Receipt isn't guaranteed.
 
 ## Implementation
 1. Implementing the successor chain.

@@ -74,5 +74,15 @@ If a Proxy class can deal with its subject solely through an abstract interface,
 ## Sample Code
 
 ```C+
-int main()
+#include<iostream>
+#include<string>
+
+using namespace std;
+
+class IBank
+{
+public:
+	virtual string WithDrawCash(void) = 0;
+	virtual ~IBank() {}
+};
 ```

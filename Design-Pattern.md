@@ -3,11 +3,14 @@ Welcome to the Studying Design Pattern.
 For Studying Design Patterns
 with Design Patterns Elements of Reusable Object-Oriented Software - Addison Wesley
 
+Creational Patterns
 1. [Abstract Factory](AbstractFactory)
 2. [Builder](Builder)
 3. [Factory Method](FactoryMethod)
 4. [Prototype](Prototype)
 5. [Singleton](Singleton)
+
+Structural Patterns
 6. [Adapter](Adapter)
 7. [Bridge](Bridge)
 8. [Composite](Composite)

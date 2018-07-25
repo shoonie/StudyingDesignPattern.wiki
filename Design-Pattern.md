@@ -18,3 +18,6 @@ with Design Patterns Elements of Reusable Object-Oriented Software - Addison Wes
 10. [Facade](Facade)
 11. [Flyweight](Flyweight)
 12. [Proxy](Proxy)
+
+### Behavioral Patterns
+13. [Chain of Responsibility](ChainofResponsibility)

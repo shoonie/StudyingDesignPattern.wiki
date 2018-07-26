@@ -23,3 +23,4 @@ with Design Patterns Elements of Reusable Object-Oriented Software - Addison Wes
 13. [Chain of Responsibility](ChainofResponsibility)
 14. [Command](Command)
 15. [Interpreter](Interpreter)
+16. [Iterator](Iterator)

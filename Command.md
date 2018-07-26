@@ -18,6 +18,7 @@ Encapsulate a request as an object, thereby letting you parameterize clients wit
 
 ## Sample Code
 ``` C++
+//https://ko.wikipedia.org/wiki/%EC%BB%A4%EB%A7%A8%EB%93%9C_%ED%8C%A8%ED%84%B4
 #include <iostream>
 #include <vector>
 #include <string>

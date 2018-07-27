@@ -26,3 +26,4 @@ with Design Patterns Elements of Reusable Object-Oriented Software - Addison Wes
 16. [Iterator](Iterator)
 17. [Mediator](Mediator)
 18. [Memento](Memento)
+19. [Observer](Observer)

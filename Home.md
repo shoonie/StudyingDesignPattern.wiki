@@ -28,4 +28,7 @@ with Design Patterns Elements of Reusable Object-Oriented Software - Addison Wes
 18. [Memento](Memento)
 19. [Observer](Observer)
 20. [State](State)
-21. 
+21. [Strategy](Strategy)
+22. [Template Method](Template_Method)
+23. [Visitor](Visitor)
+

@@ -40,13 +40,16 @@ namespace MusicPlayerSample
 		virtual ~MusicPlayerState() {}
 
 		virtual void Play(AbstractMusicPlayer * player) {
-			std::cout << "Illegal state transition from " << GetName() << " to Playing\n";
+			std::cout << "Illegal state transition from " 
+                                  << GetName() << " to Playing\n";
 		}
 		virtual void Pause(AbstractMusicPlayer * player) {
-			std::cout << "Illegal state transition from " << GetName() << " to Paused\n";
+			std::cout << "Illegal state transition from " 
+                                  << GetName() << " to Paused\n";
 		}
 		virtual void Stop(AbstractMusicPlayer * player) {
-			std::cout << "Illegal state transition from " << GetName() << " to Stopped\n";
+			std::cout << "Illegal state transition from " 
+                                  << GetName() << " to Stopped\n";
 		}
 
 		std::string GetName() { return m_name; }
